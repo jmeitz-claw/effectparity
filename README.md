@@ -91,7 +91,9 @@ Need deeper coverage for CI and multi-tool teams? **EffectParity Pro** adds:
 - **Over-blocking report:** flag legitimate developer commands (`git status`, `pytest`, editing `src/app.py`) that your policy accidentally refuses.
 - **Standalone HTML reports** and an **optional pluggable judgment hook** for routes whose effect is hard to parse statically.
 
-Get EffectParity Pro ($19, one-time) at https://meitzcraft7.gumroad.com (or in the Agent Safety Bundle).
+EffectParity Pro ($19): https://meitzcraft7.gumroad.com/l/umjctn
+
+EffectParity Pro is also included in the [Agent Safety Bundle](https://meitzcraft7.gumroad.com/l/cqzwpx).
 
 ## Honest limits
 
