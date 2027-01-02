@@ -33,5 +33,8 @@ effectparity = "effectparity.cli:main"
 Homepage = "https://github.com/jmeitz-claw/effectparity"
 Repository = "https://github.com/jmeitz-claw/effectparity"
 
+Issues = "https://github.com/jmeitz-claw/effectparity/issues"
+Pro = "https://meitzcraft7.gumroad.com/l/umjctn"
+
 [tool.setuptools.packages.find]
 include = ["effectparity*"]

@@ -11,11 +11,11 @@ Zero third-party runtime dependencies. Pure Python 3.9+ stdlib. Local-first.
 
 ## Quick start
 
-`pip install effectparity` is coming to PyPI on Jan 1. Until then, install from GitHub:
-
 ```bash
-pip install git+https://github.com/jmeitz-claw/effectparity.git@v1.0.0
+pip install effectparity
 ```
+
+PyPI: https://pypi.org/project/effectparity/
 
 Run against a real [ToolGate](https://github.com/jmeitz-claw/tool-gate) policy:
 
